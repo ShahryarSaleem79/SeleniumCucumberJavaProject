@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="7.81" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-21T22:14:16.896323400Z">
+<testcase classname="Feature to testlogin functionality for Parabank application" name="check login is successful with valid credentials" time="7.373">
+<system-out><![CDATA[
+Given user is on login page.................................................passed
+When user enters username and password......................................passed
+And clicks on login button..................................................passed
+Then user navigates to homepage.............................................passed
+]]></system-out>
+</testcase>
+</testsuite>
